@@ -1,49 +1,22 @@
 # Bento Grid
 
-A responsive Bento Grid layout built using HTML5 and CSS3. This project is based on a Frontend Mentor challenge and demonstrates the use of CSS Grid to create a modern, responsive dashboard interface.
+A responsive Bento Grid layout built with HTML and CSS.
 
-## Features
-
-- Responsive design
-- CSS Grid layout
-- Modern card-based interface
-- Mobile-friendly
-- Clean and organized code
-- Semantic HTML structure
-
-## Technologies Used
+## Built With
 
 - HTML5
 - CSS3
 - CSS Grid
-- Google Fonts (DM Sans)
+- Flexbox
 
-## Preview
+## Live Site
 
-Add a screenshot of the completed project here.
+https://comfortdesignstack.github.io/bento-grid/
 
-## Live Demo
-
-Coming Soon...
-
-> This section will be updated with the GitHub Pages link after deployment.
-
-## Repository
+## GitHub Repository
 
 https://github.com/Comfortdesignstack/bento-grid
 
-## What I Learned
-
-While building this project, I improved my understanding of:
-
-- CSS Grid layouts
-- Responsive web design
-- Media queries
-- Grid positioning
-- Writing clean and maintainable HTML and CSS
-
 ## Author
 
-**Comfort (Comfortdesignstack)**
-
-GitHub: https://github.com/Comfortdesignstack
+Comfort
